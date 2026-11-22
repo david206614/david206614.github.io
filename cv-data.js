@@ -6,7 +6,7 @@
 window.CV_DATA = {
   profile: {
     name: "Bryner David Zuñiga Valencia",
-    headline: "Software Engineering Student | Full-Stack & Systems Developer",
+    headline: "Systems Engineering Student (7th Semester) | Full-Stack & Systems Developer",
     location: "Cali, Colombia",
     email: "davidzuva@gmail.com",
     github: {
@@ -104,7 +104,7 @@ window.CV_DATA = {
 
   education: [
     {
-      degree: "B.S. in Systems Engineering (In Progress)",
+      degree: "B.S. in Systems Engineering — 7th Semester (In Progress)",
       institution: "Institución Universitaria Antonio José Camacho (UNIAJC) — Faculty of Engineering",
       period: "Cali, Colombia",
       details: "Relevant coursework: Software Engineering III, Numerical Methods, Databases.",
