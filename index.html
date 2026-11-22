@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bryner David Zuñiga Valencia — Curriculum Vitae</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae of Bryner David Zuñiga Valencia — Software Engineering Student & Full-Stack / Systems Developer."
+  />
+  <meta property="og:title" content="Bryner David Zuñiga Valencia — CV" />
+  <meta
+    property="og:description"
+    content="Software Engineering Student & Full-Stack / Systems Developer — Rust, TypeScript, React, Python."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar no-print" role="region" aria-label="Page actions">
+    <div class="toolbar-inner">
+      <span class="toolbar-badge">Online CV</span>
+      <div class="toolbar-actions">
+        <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Toggle color theme">
+          Theme
+        </button>
+        <button id="print-btn" class="btn btn-primary" type="button">
+          Download / Print PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="sheet" id="cv-root" aria-live="polite">
+    <noscript>
+      <p style="padding: 2rem;">Please enable JavaScript to view this interactive CV.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p id="footer-note"></p>
+  </footer>
+
+  <script src="cv-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
